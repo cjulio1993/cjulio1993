@@ -64,11 +64,11 @@ Atualmente estou expandindo meus conhecimentos em **Go, Node.js, Python, React, 
 
 ---
 
-# 🚀 BreezeBlocks
+# 🚀 Sonarbyte Labs
 
-**BreezeBlocks** is my personal software studio focused on building modern digital products.
+**Sonarbyte Labs** is my personal software studio focused on building modern digital products.
 
-Through BreezeBlocks I develop:
+Through Sonarbyte Labs I develop:
 
 - 🌐 Institutional Websites
 - ⚡ REST APIs
@@ -79,7 +79,7 @@ Through BreezeBlocks I develop:
 
 🔗 **Website**
 
-- https://breezeblocks.com.br
+- https://sonarbaytelabs.com.br
 - https://localcodepilot.com.br/
 - https://www.jcesar.dev.br/
 
@@ -137,7 +137,7 @@ Through BreezeBlocks I develop:
 # 📬 Contact
 
 - 📧 **Email:** <juliocs78383@gmail.com>
-- 🌐 **Website:** https://breezeblocks.com.br
+- 🌐 **Website:** https://sonarbaytelabs.com.br
 - 🌐 **Portifolio:** https://www.jcesar.dev.br/
 - 🌐 **OpenSource:** https://localcodepilot.com.br/
 - 💼 **LinkedIn:** https://linkedin.com/in/julio-cesar-70938bb0
