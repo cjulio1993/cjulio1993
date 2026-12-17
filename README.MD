@@ -79,7 +79,7 @@ Through Sonarbyte Labs I develop:
 
 🔗 **Website**
 
-- https://sonarbaytelabs.com.br
+- https://sonarbytelabslabs.com.br
 - https://localcodepilot.com.br/
 - https://www.jcesar.dev.br/
 
@@ -137,7 +137,7 @@ Through Sonarbyte Labs I develop:
 # 📬 Contact
 
 - 📧 **Email:** <juliocs78383@gmail.com>
-- 🌐 **Website:** https://sonarbaytelabs.com.br
+- 🌐 **Website:** https://sonarbytelabslabs.com.br
 - 🌐 **Portifolio:** https://www.jcesar.dev.br/
 - 🌐 **OpenSource:** https://localcodepilot.com.br/
 - 💼 **LinkedIn:** https://linkedin.com/in/julio-cesar-70938bb0
